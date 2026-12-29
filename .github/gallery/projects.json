@@ -31,8 +31,8 @@
     "title": "RGBtoHDMI with Paula audio",
     "description": "A Raspberry Pi Zero provides HDMI video for the A2000 and A3000. Our Rev 8 modification adds a separate stereo output from Paula to AmiGUS. This revision awaits hardware testing.",
     "image": "kicad_AmigaAdapter/VideoSlot/UKC_JMC_Paula/output/RGBtoHDMI_Paula_Rev8_Preview.png",
-    "revision": "f35d6dba03470c0c91758184160e365bbccc2129",
-    "alt": "Rev 8 video-slot board with the Paula audio header beside the gold edge connector",
+    "revision": "d517e0a8b4243634ee7a618b2346790f38768e8c",
+    "alt": "Black Rev 8 video-slot PCB with white silkscreen, gold edge contacts and a separate Paula audio header",
     "links": {
       "Wiring guide": "kicad_AmigaAdapter/VideoSlot/UKC_JMC_Paula/README.md",
       "Technical notes": "kicad_AmigaAdapter/VideoSlot/UKC_JMC_Paula/docs/technical-notes.md"
