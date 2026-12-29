@@ -126,7 +126,10 @@ async function refresh(source, get = api) {
   for (const repo of additional) add('More Amiga projects', row(repo, await automatic(repo, get)));
 
   const nav = [...sections.keys()].map(s => '[' + s + '](#' + s.toLowerCase().replaceAll(' ', '-') + ')');
-  nav.push('[Amiga topic search](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)');
+  if (/^## Building your own\s*$/m.test(source.slice(source.indexOf(end)))) {
+    nav.push('[Building your own](#building-your-own)');
+  }
+  nav.push('[Browse tagged projects](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)');
   const blocks = [...sections].map(([title, rows]) => '## ' + title + '\n\n<table>\n' + rows.join('\n') + '\n</table>');
   const content = [nav.join(' · '), ...blocks].join('\n\n');
   return source.slice(0, source.indexOf(start) + start.length) + '\n\n' + content + '\n\n' + source.slice(source.indexOf(end));

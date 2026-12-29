@@ -64,6 +64,14 @@ test('fail closed on broken markers or incomplete or unavailable public data', a
   await assert.rejects(refresh(doc, async () => { throw new Error('API unavailable'); }), /API unavailable/);
 });
 
+test('navigation respects hand-written headings outside the gallery', async () => {
+  const guide = '## Building your own\n\nKeep this section as written.\n';
+  const result = await refresh(doc + guide, list());
+  assert.ok(result.includes('[Building your own](#building-your-own)'));
+  assert.ok(result.endsWith(guide));
+  assert.ok(!(await refresh(doc, list())).includes('#building-your-own'));
+});
+
 test('the profile retains a single gallery and no duplicate curated IDs', () => {
   const source = fs.readFileSync('README.md', 'utf8');
   assert.equal(source.split('<!-- AMIGA-GALLERY:START -->').length, 2);
