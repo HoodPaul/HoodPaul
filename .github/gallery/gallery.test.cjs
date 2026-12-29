@@ -77,3 +77,21 @@ test('the profile retains a single gallery and no duplicate curated IDs', () => 
   assert.equal(source.split('<!-- AMIGA-GALLERY:START -->').length, 2);
   assert.equal(new Set(curated.map(c => c.id)).size, curated.length);
 });
+
+test('multiple board views use the same revision in a single project row', async () => {
+  const card = curated.find(c => c.additionalImages?.length);
+  assert.ok(card);
+  const repo = make(card.id, 'amiga-boards');
+  const html = await refresh(doc, list(repo));
+  const pictures = [card, ...card.additionalImages];
+  assert.equal(html.match(/<tr>/g).length, 1);
+  assert.equal(html.match(/<img /g).length, pictures.length);
+  let previous = -1;
+  for (const item of pictures) {
+    const offset = html.indexOf('/amiga-boards/' + card.revision + '/' + item.image);
+    assert.ok(offset > previous);
+    previous = offset;
+  }
+  assert.equal(await refresh(html, list(repo)), html);
+  assert.equal(await refresh(html, list()), await refresh(doc, list()));
+});

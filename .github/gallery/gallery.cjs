@@ -88,15 +88,18 @@ async function automatic(repo, get) {
 function row(repo, card) {
   const full = owner + '/' + repo.name;
   const url = 'https://github.com/' + full;
-  const src = card.image
-    ? 'https://raw.githubusercontent.com/' + full + '/' + encodePath(card.revision) + '/' + encodePath(card.image)
-    : 'https://opengraph.githubassets.com/1/' + full;
+  const pictures = [card, ...(card.additionalImages || [])].map(item => {
+    const src = item.image
+      ? 'https://raw.githubusercontent.com/' + full + '/' + encodePath(card.revision) + '/' + encodePath(item.image)
+      : 'https://opengraph.githubassets.com/1/' + full;
+    return '<a href="' + url + '"><img width="' + (card.imageWidth || '100%') + '" src="' + escape(src) + '" alt="' + escape(item.alt) + '"></a>';
+  }).join('<br>');
   const links = Object.entries(card.links).map(([label, path]) =>
     '<a href="' + url + '/blob/' + encodePath(repo.default_branch) + '/' + encodePath(path) + '">' + escape(label) + '</a>');
   return [
     '  <tr>',
     '    <td width="36%" align="center" valign="middle">',
-    '      <a href="' + url + '"><img width="' + (card.imageWidth || '100%') + '" src="' + escape(src) + '" alt="' + escape(card.alt) + '"></a>',
+    '      ' + pictures,
     '    </td>',
     '    <td valign="middle">',
     '      <strong><a href="' + url + '">' + escape(card.title) + '</a></strong>',

@@ -3,12 +3,13 @@
     "id": 1426087108,
     "section": "Memory",
     "title": "72-pin FPM SIMM · Rev A7",
-    "description": "We built 4 MB and 8 MB SIMMs using Hyundai chips recovered from donor modules. In our initial test, my A4000D recognised <strong>18 MB</strong> across the five modules pictured.<br><br>One 8 MB SIMM supplied <strong>2 MB of Chip RAM</strong>. Four 4 MB SIMMs supplied <strong>16 MB of Fast RAM</strong>.",
-    "image": "docs/hardware-tests/2026-11-07/a4000d-reva7-installed-simms.png",
-    "revision": "b1f5bc1b3c891a7d4587a51b0df863a5fb17bea8",
-    "alt": "Five black A7 SIMMs installed in the Amiga 4000D motherboard",
+    "description": "We built 4 MB and 8 MB SIMMs using Hyundai chips recovered from donor modules. In our first test, my A4000D recognised <strong>18 MB</strong> across five SIMMs.<br><br>One 8 MB SIMM supplied <strong>2 MB of Chip RAM</strong>. Four 4 MB SIMMs supplied <strong>16 MB of Fast RAM</strong>.",
+    "image": "previews/kicad-front.png",
+    "revision": "d3e99a2dc3838de87a76dd99e91f068394c53177",
+    "alt": "Black A7 SIMM with two DRAM footprints on the front, white silkscreen and gold edge contacts",
     "links": {
       "First hardware test": "docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md",
+      "Installed modules": "docs/hardware-tests/2026-11-07/a4000d-reva7-installed-simms.png",
       "Assembly guide": "docs/ASSEMBLY.md"
     }
   },
@@ -17,9 +18,9 @@
     "section": "Memory",
     "title": "72-pin FPM SIMM · Rev X1",
     "description": "A second layout for reusing 1M × 4 DRAMs from damaged SIMMs. Eight chips make a 4 MB module and sixteen make an 8 MB module. The X1 is an untested prototype.",
-    "image": "previews/populated-4MB-front.png",
-    "revision": "7e5041cee3b2b8c5a56274f6feec3a554da6c1bd",
-    "alt": "X1 memory module layout with eight DRAM positions populated on the front",
+    "image": "previews/kicad-front.png",
+    "revision": "cc4ba4ea830ba563fc9f6d15a8e5571a91b2f289",
+    "alt": "Black X1 SIMM with eight DRAM footprints on the front, white silkscreen and gold edge contacts",
     "links": {
       "Assembly guide": "ASSEMBLY.md",
       "Design review": "validation/RELEASE-REVIEW.md"
@@ -43,9 +44,9 @@
     "section": "Expansion boards",
     "title": "Amiga 4000D IDE expansion",
     "description": "This compact PCB combines two 40-pin IDE headers with a floppy pass-through. The design allows for up to four IDE devices with compatible software. Physical fit and operation still need testing.",
-    "image": "previews/appearance-front.png",
-    "revision": "b3998c4a64b2f5f12d0cf31bf113526c98e8455d",
-    "alt": "Front view of the A4000D board showing two IDE headers and the floppy connector",
+    "image": "previews/kicad-front.png",
+    "revision": "5e8c377cc9b89ea9f52ef977c23135db7c787319",
+    "alt": "Black A4000D IDE expansion PCB with white connector labels and gold through-hole pads",
     "links": {
       "Mechanical details": "docs/MECHANICAL.md",
       "Assembly guide": "docs/ASSEMBLY.md"
@@ -56,14 +57,20 @@
     "id": 1505657691,
     "section": "Expansion boards",
     "title": "Drive and fan power distribution",
-    "description": "One floppy power lead feeds four drives or accessories and a fan. The fan voltage is fixed on each board, so choose the layout that matches your fan. Load testing is still outstanding.",
-    "image": "5V-FAN/docs/top.png",
-    "revision": "86d0916f4757244ae8ff09ece0b198c1e076ffbd",
-    "alt": "The 5 V fan version of the power board with five Berg headers and one fan header",
+    "description": "One floppy power lead feeds four drives or accessories and a fan. The upper board takes a <strong>5 V fan</strong> and the lower board takes a <strong>12 V fan</strong>. Load testing is still outstanding.",
+    "image": "5V-FAN/docs/kicad-front.png",
+    "revision": "51160f714ccff1a78f5ea865b3b3edbe711bcb8a",
+    "alt": "Black power distribution board with gold pads and a white 5V marking beside the fan header",
     "links": {
       "5 V fan board": "5V-FAN/README.md",
       "12 V fan board": "12V-FAN/README.md"
-    }
+    },
+    "additionalImages": [
+      {
+        "image": "12V-FAN/docs/kicad-front.png",
+        "alt": "Black power distribution board with gold pads and a white 12V marking beside the fan header"
+      }
+    ]
   },
   {
     "id": 1453874556,
