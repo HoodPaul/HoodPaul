@@ -22,12 +22,12 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
 <table>
   <tr>
     <td width="36%" align="center" valign="middle">
-      <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-72pin-fpm-simm/d3e99a2dc3838de87a76dd99e91f068394c53177/previews/kicad-front.png" alt="Black 72-pin FPM SIMM (Rev A7) with two DRAM footprints on the front, white silkscreen and gold edge contacts"></a>
+      <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-72pin-fpm-simm-1mx16/d3e99a2dc3838de87a76dd99e91f068394c53177/previews/kicad-front.png" alt="Black 72-pin FPM SIMM (Rev A7) with two DRAM footprints on the front, white silkscreen and gold edge contacts"></a>
     </td>
     <td valign="middle">
-      <strong><a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm">Amiga 72-pin FPM SIMM (1M×16)</a></strong>
+      <strong><a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16">Amiga 72-pin FPM SIMM (1M×16)</a></strong>
       <p>We built 4 MB and 8 MB SIMMs on Rev A7 boards using Hyundai chips recovered from donor modules. In our first test, my A4000D recognised <strong>18 MB</strong> across five SIMMs.<br><br>One 8 MB SIMM supplied <strong>2 MB of Chip RAM</strong>. Four 4 MB SIMMs supplied <strong>16 MB of Fast RAM</strong>.</p>
-      <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md">First hardware test</a> · <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/hardware-tests/2026-11-07/a4000d-reva7-installed-simms.png">Installed modules</a> · <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/ASSEMBLY.md">Assembly guide</a>
+      <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16/blob/main/docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md">First hardware test</a> · <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16/blob/main/docs/hardware-tests/2026-11-07/a4000d-reva7-installed-simms.png">Installed modules</a> · <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16/blob/main/docs/ASSEMBLY.md">Assembly guide</a>
     </td>
   </tr>
   <tr>
