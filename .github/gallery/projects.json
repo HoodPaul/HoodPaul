@@ -29,6 +29,10 @@
       {
         "name": "Amiga 1200 Tower",
         "slug": "a1200-tower"
+      },
+      {
+        "name": "Raspberry Pi 500+ (emulation)",
+        "slug": "emulated-amiga"
       }
     ]
   },

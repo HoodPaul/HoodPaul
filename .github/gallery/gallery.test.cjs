@@ -96,13 +96,14 @@ test('multiple board views use the same revision in a single project row', async
   assert.equal(await refresh(html, list()), await refresh(doc, list()));
 });
 
-test('show all six machines above the hardware gallery only when public', async () => {
+test('show the six Amigas and the Pi 500+ above the hardware gallery only when public', async () => {
   const card = curated.find(c => c.machines);
   const board = curated.find(c => c.image);
   const repo = make(card.id, 'amiga-builds');
   const hardware = make(board.id, 'amiga-board');
   const html = await refresh(doc, list(hardware, repo));
-  assert.equal(card.machines.length, 6);
+  assert.equal(card.machines.length, 7);
+  assert.ok(html.includes('[Raspberry Pi 500+ (emulation)](https://hoodpaul.github.io/amiga-builds/builds/emulated-amiga.html)'));
   for (const m of card.machines) {
     assert.equal(html.split('/amiga-builds/builds/' + m.slug + '.html').length, 2);
   }

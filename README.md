@@ -15,7 +15,7 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
 | [Amiga 2000 EATX](https://hoodpaul.github.io/amiga-builds/builds/a2000-eatx.html) | Fractal Design Focus G, N2630 build and a custom three-drive caddy. |
 | [Amiga 4000D](https://hoodpaul.github.io/amiga-builds/builds/a4000d.html) | Black RetroZen desktop, BFG9060, Mediator and the first A7 SIMM test. |
 
-**Also in the collection** · [Amiga 500](https://hoodpaul.github.io/amiga-builds/builds/a500.html) · [Amiga 600](https://hoodpaul.github.io/amiga-builds/builds/a600.html) · [Amiga 1200](https://hoodpaul.github.io/amiga-builds/builds/a1200.html) · [Amiga 1200 Tower](https://hoodpaul.github.io/amiga-builds/builds/a1200-tower.html)
+**Also in the collection** · [Amiga 500](https://hoodpaul.github.io/amiga-builds/builds/a500.html) · [Amiga 600](https://hoodpaul.github.io/amiga-builds/builds/a600.html) · [Amiga 1200](https://hoodpaul.github.io/amiga-builds/builds/a1200.html) · [Amiga 1200 Tower](https://hoodpaul.github.io/amiga-builds/builds/a1200-tower.html) · [Raspberry Pi 500+ (emulation)](https://hoodpaul.github.io/amiga-builds/builds/emulated-amiga.html)
 
 ## Memory
 
