@@ -1,8 +1,10 @@
 # Amiga hardware projects
 
-I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with **Jon at JMC Electronics** on upgrades and replacement parts for classic Amigas. Most of these designs started with a practical problem on my **Amiga 2000 EATX** or **4000D**.
+I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with **Jon** at [JMC Electronics](https://www.jmc-electronics.co.uk/) on upgrades and replacement parts for classic Amigas. Most of these designs started with a practical problem on my **Amiga 2000 EATX** or **4000D**.
 
-[Memory](#memory) · [Expansion boards](#expansion-boards) · [Printed parts and repairs](#printed-parts-and-repairs) · [All Amiga projects](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)
+<!-- AMIGA-GALLERY:START -->
+
+[Memory](#memory) · [Expansion boards](#expansion-boards) · [Printed parts and repairs](#printed-parts-and-repairs) · [Amiga topic search](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)
 
 ## Memory
 
@@ -88,6 +90,8 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
     </td>
   </tr>
 </table>
+
+<!-- AMIGA-GALLERY:END -->
 
 ## Building your own
 

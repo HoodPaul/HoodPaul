@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1426087108,
+    "section": "Memory",
+    "title": "72-pin FPM SIMM · Rev A7",
+    "description": "We built 4 MB and 8 MB SIMMs using Hyundai chips recovered from donor modules. In our initial test, my A4000D recognised <strong>18 MB</strong> across the five modules pictured.<br><br>One 8 MB SIMM supplied <strong>2 MB of Chip RAM</strong>. Four 4 MB SIMMs supplied <strong>16 MB of Fast RAM</strong>.",
+    "image": "docs/hardware-tests/2026-11-07/a4000d-reva7-installed-simms.png",
+    "revision": "b1f5bc1b3c891a7d4587a51b0df863a5fb17bea8",
+    "alt": "Five black A7 SIMMs installed in the Amiga 4000D motherboard",
+    "links": {
+      "First hardware test": "docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md",
+      "Assembly guide": "docs/ASSEMBLY.md"
+    }
+  },
+  {
+    "id": 1451376039,
+    "section": "Memory",
+    "title": "72-pin FPM SIMM · Rev X1",
+    "description": "A second layout for reusing 1M × 4 DRAMs from damaged SIMMs. Eight chips make a 4 MB module and sixteen make an 8 MB module. The X1 is an untested prototype.",
+    "image": "previews/populated-4MB-front.png",
+    "revision": "7e5041cee3b2b8c5a56274f6feec3a554da6c1bd",
+    "alt": "X1 memory module layout with eight DRAM positions populated on the front",
+    "links": {
+      "Assembly guide": "ASSEMBLY.md",
+      "Design review": "validation/RELEASE-REVIEW.md"
+    }
+  },
+  {
+    "id": 1488325361,
+    "section": "Expansion boards",
+    "title": "RGBtoHDMI with Paula audio",
+    "description": "A Raspberry Pi Zero provides HDMI video for the A2000 and A3000. Our Rev 8 modification adds a separate stereo output from Paula to AmiGUS. This revision awaits hardware testing.",
+    "image": "kicad_AmigaAdapter/VideoSlot/UKC_JMC_Paula/output/RGBtoHDMI_Paula_Rev8_Preview.png",
+    "revision": "f35d6dba03470c0c91758184160e365bbccc2129",
+    "alt": "Rev 8 video-slot board with the Paula audio header beside the gold edge connector",
+    "links": {
+      "Wiring guide": "kicad_AmigaAdapter/VideoSlot/UKC_JMC_Paula/README.md",
+      "Technical notes": "kicad_AmigaAdapter/VideoSlot/UKC_JMC_Paula/docs/technical-notes.md"
+    }
+  },
+  {
+    "id": 1434682863,
+    "section": "Expansion boards",
+    "title": "Amiga 4000D IDE expansion",
+    "description": "This compact PCB combines two 40-pin IDE headers with a floppy pass-through. The design allows for up to four IDE devices with compatible software. Physical fit and operation still need testing.",
+    "image": "previews/appearance-front.png",
+    "revision": "b3998c4a64b2f5f12d0cf31bf113526c98e8455d",
+    "alt": "Front view of the A4000D board showing two IDE headers and the floppy connector",
+    "links": {
+      "Mechanical details": "docs/MECHANICAL.md",
+      "Assembly guide": "docs/ASSEMBLY.md"
+    },
+    "imageWidth": "72%"
+  },
+  {
+    "id": 1505657691,
+    "section": "Expansion boards",
+    "title": "Drive and fan power distribution",
+    "description": "One floppy power lead feeds four drives or accessories and a fan. The fan voltage is fixed on each board, so choose the layout that matches your fan. Load testing is still outstanding.",
+    "image": "5V-FAN/docs/top.png",
+    "revision": "86d0916f4757244ae8ff09ece0b198c1e076ffbd",
+    "alt": "The 5 V fan version of the power board with five Berg headers and one fan header",
+    "links": {
+      "5 V fan board": "5V-FAN/README.md",
+      "12 V fan board": "12V-FAN/README.md"
+    }
+  },
+  {
+    "id": 1453874556,
+    "section": "Printed parts and repairs",
+    "title": "3D-printed Amiga parts",
+    "description": "Fitting a slim optical drive and two floppy drives into a Fractal Design Focus G led to the caddy shown here. The collection also includes a BlueSCSI tray, port brackets and power board mounts.",
+    "image": "drive-caddy-2000-eatx/Preview.png",
+    "revision": "f9c74ea880b5bca38b54a1527572ca4650dceb3e",
+    "alt": "Front and rear views of the two-piece A2000 EATX drive caddy",
+    "links": {
+      "A2000 EATX caddy": "drive-caddy-2000-eatx/README.md",
+      "A4000 BlueSCSI tray": "bluescsi-a4000-tray/README.md"
+    }
+  },
+  {
+    "id": 1507482103,
+    "section": "Printed parts and repairs",
+    "title": "Right-angle DB23 connector",
+    "description": "A printed bracket and 23 formed wires turn a solder-cup DB23 into a right-angle connector. The same bracket fits the male video plug and the female external floppy socket.",
+    "image": "docs/images/connector.png",
+    "revision": "bfb59877cfdbdb34dfc387bd6c961d72dddcd846",
+    "alt": "A female DB23 socket in the printed right-angle bracket",
+    "links": {
+      "Illustrated guide (PDF)": "docs/Amiga-DB23-Alternative.pdf",
+      "Assembly steps": "docs/assembly.md"
+    }
+  }
+]
