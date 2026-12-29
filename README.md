@@ -4,7 +4,7 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
 
 <!-- AMIGA-GALLERY:START -->
 
-[Memory](#memory) · [Expansion boards](#expansion-boards) · [Printed parts and repairs](#printed-parts-and-repairs) · [Amiga topic search](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)
+[Memory](#memory) · [Expansion boards](#expansion-boards) · [Printed parts and repairs](#printed-parts-and-repairs) · [Building your own](#building-your-own) · [Browse tagged projects](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)
 
 ## Memory
 
