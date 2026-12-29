@@ -4,7 +4,18 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
 
 <!-- AMIGA-GALLERY:START -->
 
-[Memory](#memory) · [Expansion boards](#expansion-boards) · [Printed parts and repairs](#printed-parts-and-repairs) · [Building your own](#building-your-own) · [Browse tagged projects](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)
+[My Amiga builds](#my-amiga-builds) · [Memory](#memory) · [Expansion boards](#expansion-boards) · [Printed parts and repairs](#printed-parts-and-repairs) · [Building your own](#building-your-own) · [Browse tagged projects](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)
+
+## My Amiga builds
+
+[**Browse the website**](https://hoodpaul.github.io/amiga-builds/) · [Hardware projects](https://hoodpaul.github.io/amiga-builds/projects.html) · [Parts and suppliers](https://hoodpaul.github.io/amiga-builds/parts.html) · [GitHub files](https://github.com/HoodPaul/amiga-builds/blob/main/README.md)
+
+| Build diary | Inside the machine |
+| --- | --- |
+| [Amiga 2000 EATX](https://hoodpaul.github.io/amiga-builds/builds/a2000-eatx.html) | Fractal Design Focus G, N2630 build and a custom three-drive caddy. |
+| [Amiga 4000D](https://hoodpaul.github.io/amiga-builds/builds/a4000d.html) | Black RetroZen desktop, BFG9060, Mediator and the first A7 SIMM test. |
+
+**Also in the collection** · [Amiga 500](https://hoodpaul.github.io/amiga-builds/builds/a500.html) · [Amiga 600](https://hoodpaul.github.io/amiga-builds/builds/a600.html) · [Amiga 1200](https://hoodpaul.github.io/amiga-builds/builds/a1200.html) · [Amiga 1200 Tower](https://hoodpaul.github.io/amiga-builds/builds/a1200-tower.html)
 
 ## Memory
 
