@@ -11,17 +11,17 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
 <table>
   <tr>
     <td width="36%" align="center" valign="middle">
-      <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-72pin-fpm-simm/b1f5bc1b3c891a7d4587a51b0df863a5fb17bea8/docs/hardware-tests/2026-11-07/a4000d-reva7-installed-simms.png" alt="Five black A7 SIMMs installed in the Amiga 4000D motherboard"></a>
+      <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-72pin-fpm-simm/d3e99a2dc3838de87a76dd99e91f068394c53177/previews/kicad-front.png" alt="Black A7 SIMM with two DRAM footprints on the front, white silkscreen and gold edge contacts"></a>
     </td>
     <td valign="middle">
       <strong><a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm">72-pin FPM SIMM · Rev A7</a></strong>
-      <p>We built 4 MB and 8 MB SIMMs using Hyundai chips recovered from donor modules. In our initial test, my A4000D recognised <strong>18 MB</strong> across the five modules pictured.<br><br>One 8 MB SIMM supplied <strong>2 MB of Chip RAM</strong>. Four 4 MB SIMMs supplied <strong>16 MB of Fast RAM</strong>.</p>
-      <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md">First hardware test</a> · <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/ASSEMBLY.md">Assembly guide</a>
+      <p>We built 4 MB and 8 MB SIMMs using Hyundai chips recovered from donor modules. In our first test, my A4000D recognised <strong>18 MB</strong> across five SIMMs.<br><br>One 8 MB SIMM supplied <strong>2 MB of Chip RAM</strong>. Four 4 MB SIMMs supplied <strong>16 MB of Fast RAM</strong>.</p>
+      <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md">First hardware test</a> · <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/hardware-tests/2026-11-07/a4000d-reva7-installed-simms.png">Installed modules</a> · <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/ASSEMBLY.md">Assembly guide</a>
     </td>
   </tr>
   <tr>
     <td width="36%" align="center" valign="middle">
-      <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-72pin-fpm-simm-1mx4/7e5041cee3b2b8c5a56274f6feec3a554da6c1bd/previews/populated-4MB-front.png" alt="X1 memory module layout with eight DRAM positions populated on the front"></a>
+      <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-72pin-fpm-simm-1mx4/cc4ba4ea830ba563fc9f6d15a8e5571a91b2f289/previews/kicad-front.png" alt="Black X1 SIMM with eight DRAM footprints on the front, white silkscreen and gold edge contacts"></a>
     </td>
     <td valign="middle">
       <strong><a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4">72-pin FPM SIMM · Rev X1</a></strong>
@@ -46,7 +46,7 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
   </tr>
   <tr>
     <td width="36%" align="center" valign="middle">
-      <a href="https://github.com/HoodPaul/amiga-4000d-ide-expansion"><img width="72%" src="https://raw.githubusercontent.com/HoodPaul/amiga-4000d-ide-expansion/b3998c4a64b2f5f12d0cf31bf113526c98e8455d/previews/appearance-front.png" alt="Front view of the A4000D board showing two IDE headers and the floppy connector"></a>
+      <a href="https://github.com/HoodPaul/amiga-4000d-ide-expansion"><img width="72%" src="https://raw.githubusercontent.com/HoodPaul/amiga-4000d-ide-expansion/5e8c377cc9b89ea9f52ef977c23135db7c787319/previews/kicad-front.png" alt="Black A4000D IDE expansion PCB with white connector labels and gold through-hole pads"></a>
     </td>
     <td valign="middle">
       <strong><a href="https://github.com/HoodPaul/amiga-4000d-ide-expansion">Amiga 4000D IDE expansion</a></strong>
@@ -56,11 +56,11 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
   </tr>
   <tr>
     <td width="36%" align="center" valign="middle">
-      <a href="https://github.com/HoodPaul/amiga-power-distribution"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-power-distribution/86d0916f4757244ae8ff09ece0b198c1e076ffbd/5V-FAN/docs/top.png" alt="The 5 V fan version of the power board with five Berg headers and one fan header"></a>
+      <a href="https://github.com/HoodPaul/amiga-power-distribution"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-power-distribution/51160f714ccff1a78f5ea865b3b3edbe711bcb8a/5V-FAN/docs/kicad-front.png" alt="Black power distribution board with gold pads and a white 5V marking beside the fan header"></a><br><a href="https://github.com/HoodPaul/amiga-power-distribution"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-power-distribution/51160f714ccff1a78f5ea865b3b3edbe711bcb8a/12V-FAN/docs/kicad-front.png" alt="Black power distribution board with gold pads and a white 12V marking beside the fan header"></a>
     </td>
     <td valign="middle">
       <strong><a href="https://github.com/HoodPaul/amiga-power-distribution">Drive and fan power distribution</a></strong>
-      <p>One floppy power lead feeds four drives or accessories and a fan. The fan voltage is fixed on each board, so choose the layout that matches your fan. Load testing is still outstanding.</p>
+      <p>One floppy power lead feeds four drives or accessories and a fan. The upper board takes a <strong>5 V fan</strong> and the lower board takes a <strong>12 V fan</strong>. Load testing is still outstanding.</p>
       <a href="https://github.com/HoodPaul/amiga-power-distribution/blob/main/5V-FAN/README.md">5 V fan board</a> · <a href="https://github.com/HoodPaul/amiga-power-distribution/blob/main/12V-FAN/README.md">12 V fan board</a>
     </td>
   </tr>
