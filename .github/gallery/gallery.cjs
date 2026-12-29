@@ -85,6 +85,24 @@ async function automatic(repo, get) {
   };
 }
 
+function builds(repo, card) {
+  const root = 'https://github.com/' + owner + '/' + repo.name;
+  const site = 'https://' + owner.toLowerCase() + '.github.io/' + repo.name + '/';
+  const link = machine => '[' + machine.name + '](' + site + 'builds/' + machine.slug + '.html)';
+  const diaries = card.machines.filter(m => m.note);
+  const others = card.machines.filter(m => !m.note);
+  return [
+    '[**' + card.title + '**](' + site + ') · [Hardware projects](' + site + 'projects.html) · ' +
+      '[Parts and suppliers](' + site + 'parts.html) · [GitHub files](' + root + '/blob/' + encodePath(repo.default_branch) + '/README.md)',
+    '',
+    '| Build diary | Inside the machine |',
+    '| --- | --- |',
+    ...diaries.map(m => '| ' + link(m) + ' | ' + m.note + ' |'),
+    '',
+    '**Also in the collection** · ' + others.map(link).join(' · ')
+  ].join('\n');
+}
+
 function row(repo, card) {
   const full = owner + '/' + repo.name;
   const url = 'https://github.com/' + full;
@@ -120,21 +138,25 @@ async function refresh(source, get = api) {
     if (!sections.has(section)) sections.set(section, []);
     sections.get(section).push(html);
   }
+  const collections = new Map();
   for (const card of curated) {
     const repo = repos.find(r => r.id === card.id);
-    if (repo) add(card.section, row(repo, card));
+    if (!repo) continue;
+    if (card.machines) collections.set(card.section, builds(repo, card));
+    else add(card.section, row(repo, card));
   }
   const additional = repos.filter(r => !curated.some(c => c.id === r.id));
   additional.sort((a, b) => a.name.localeCompare(b.name, 'en'));
   for (const repo of additional) add('More Amiga projects', row(repo, await automatic(repo, get)));
 
-  const nav = [...sections.keys()].map(s => '[' + s + '](#' + s.toLowerCase().replaceAll(' ', '-') + ')');
+  const nav = [...collections.keys(), ...sections.keys()].map(s => '[' + s + '](#' + s.toLowerCase().replaceAll(' ', '-') + ')');
   if (/^## Building your own\s*$/m.test(source.slice(source.indexOf(end)))) {
     nav.push('[Building your own](#building-your-own)');
   }
   nav.push('[Browse tagged projects](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)');
   const blocks = [...sections].map(([title, rows]) => '## ' + title + '\n\n<table>\n' + rows.join('\n') + '\n</table>');
-  const content = [nav.join(' · '), ...blocks].join('\n\n');
+  const diaries = [...collections].map(([title, text]) => '## ' + title + '\n\n' + text);
+  const content = [nav.join(' · '), ...diaries, ...blocks].join('\n\n');
   return source.slice(0, source.indexOf(start) + start.length) + '\n\n' + content + '\n\n' + source.slice(source.indexOf(end));
 }
 
@@ -143,7 +165,7 @@ if (require.main === module) {
   const original = fs.readFileSync('README.md', 'utf8');
   refresh(original).then(updated => {
     if (updated !== original) fs.writeFileSync('README.md', updated);
-    console.log('Public projects in gallery: ' + (updated.match(/<tr>/g) || []).length);
+    console.log('Public gallery rows: ' + (updated.match(/<tr>/g) || []).length);
   }).catch(error => {
     console.error(error.message);
     process.exitCode = 1;

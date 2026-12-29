@@ -18,6 +18,10 @@ Edit the introduction and closing notes in the [profile README](../../README.md)
 
 [projects.json](projects.json) holds the hand-written entries in display order. Each entry uses GitHub’s numeric repository ID so a rename keeps its title, section and links. To customise an automatic entry, follow an existing entry and use public details only. The revision pins its image to a specific commit. Guide links follow the current default branch.
 
+## My Amiga builds
+
+The collection uses a single public repository entry with a `machines` list. Entries with a `note` appear in the build diary table. The other machines appear below it as links. The website and Markdown files are in [amiga-builds](https://github.com/HoodPaul/amiga-builds). Photo and component updates belong there.
+
 ## Running a check
 
 The [workflow](../workflows/amiga-gallery.yml) checks at 00:23, 06:23, 12:23 and 18:23 UTC, and after relevant pushes to `main`. For an immediate refresh, open **Actions**, select **Refresh Amiga gallery** and choose **Run workflow** on `main`. No personal access token is required.
