@@ -13,7 +13,7 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
 | Build diary | Inside the machine |
 | --- | --- |
 | [Amiga 2000 EATX](https://hoodpaul.github.io/amiga-builds/builds/a2000-eatx.html) | Fractal Design Focus G, N2630 build and a custom three-drive caddy. |
-| [Amiga 4000D](https://hoodpaul.github.io/amiga-builds/builds/a4000d.html) | Black RetroZen desktop, BFG9060, Mediator and the first A7 SIMM test. |
+| [Amiga 4000D](https://hoodpaul.github.io/amiga-builds/builds/a4000d.html) | Black RetroZen desktop, BFG9060, Mediator and the first test of our custom 72-pin FPM SIMMs. |
 
 **Also in the collection** · [Amiga 500](https://hoodpaul.github.io/amiga-builds/builds/a500.html) · [Amiga 600](https://hoodpaul.github.io/amiga-builds/builds/a600.html) · [Amiga 1200](https://hoodpaul.github.io/amiga-builds/builds/a1200.html) · [Amiga 1200 Tower](https://hoodpaul.github.io/amiga-builds/builds/a1200-tower.html) · [Raspberry Pi 500+ (emulation)](https://hoodpaul.github.io/amiga-builds/builds/emulated-amiga.html)
 
@@ -22,21 +22,21 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
 <table>
   <tr>
     <td width="36%" align="center" valign="middle">
-      <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-72pin-fpm-simm/d3e99a2dc3838de87a76dd99e91f068394c53177/previews/kicad-front.png" alt="Black A7 SIMM with two DRAM footprints on the front, white silkscreen and gold edge contacts"></a>
+      <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-72pin-fpm-simm/d3e99a2dc3838de87a76dd99e91f068394c53177/previews/kicad-front.png" alt="Black 72-pin FPM SIMM (Rev A7) with two DRAM footprints on the front, white silkscreen and gold edge contacts"></a>
     </td>
     <td valign="middle">
-      <strong><a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm">72-pin FPM SIMM · Rev A7</a></strong>
-      <p>We built 4 MB and 8 MB SIMMs using Hyundai chips recovered from donor modules. In our first test, my A4000D recognised <strong>18 MB</strong> across five SIMMs.<br><br>One 8 MB SIMM supplied <strong>2 MB of Chip RAM</strong>. Four 4 MB SIMMs supplied <strong>16 MB of Fast RAM</strong>.</p>
+      <strong><a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm">Amiga 72-pin FPM SIMM (1M×16)</a></strong>
+      <p>We built 4 MB and 8 MB SIMMs on Rev A7 boards using Hyundai chips recovered from donor modules. In our first test, my A4000D recognised <strong>18 MB</strong> across five SIMMs.<br><br>One 8 MB SIMM supplied <strong>2 MB of Chip RAM</strong>. Four 4 MB SIMMs supplied <strong>16 MB of Fast RAM</strong>.</p>
       <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md">First hardware test</a> · <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/hardware-tests/2026-11-07/a4000d-reva7-installed-simms.png">Installed modules</a> · <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/docs/ASSEMBLY.md">Assembly guide</a>
     </td>
   </tr>
   <tr>
     <td width="36%" align="center" valign="middle">
-      <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-72pin-fpm-simm-1mx4/cc4ba4ea830ba563fc9f6d15a8e5571a91b2f289/previews/kicad-front.png" alt="Black X1 SIMM with eight DRAM footprints on the front, white silkscreen and gold edge contacts"></a>
+      <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-72pin-fpm-simm-1mx4/cc4ba4ea830ba563fc9f6d15a8e5571a91b2f289/previews/kicad-front.png" alt="Black 72-pin FPM SIMM (Rev X1) with eight DRAM footprints on the front, white silkscreen and gold edge contacts"></a>
     </td>
     <td valign="middle">
-      <strong><a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4">72-pin FPM SIMM · Rev X1</a></strong>
-      <p>A second layout for reusing 1M × 4 DRAMs from damaged SIMMs. Eight chips make a 4 MB module and sixteen make an 8 MB module. The X1 is an untested prototype.</p>
+      <strong><a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4">Amiga 72-pin FPM SIMM (1M×4)</a></strong>
+      <p>Rev X1 reuses working chips from damaged SIMMs. Eight chips make a 4 MB module and sixteen make an 8 MB module. This prototype has yet to be tested in hardware.</p>
       <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4/blob/main/ASSEMBLY.md">Assembly guide</a> · <a href="https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4/blob/main/validation/RELEASE-REVIEW.md">Design review</a>
     </td>
   </tr>
