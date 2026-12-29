@@ -36,7 +36,7 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
 <table>
   <tr>
     <td width="36%" align="center" valign="middle">
-      <a href="https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi/f35d6dba03470c0c91758184160e365bbccc2129/kicad_AmigaAdapter/VideoSlot/UKC_JMC_Paula/output/RGBtoHDMI_Paula_Rev8_Preview.png" alt="Rev 8 video-slot board with the Paula audio header beside the gold edge connector"></a>
+      <a href="https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi/d517e0a8b4243634ee7a618b2346790f38768e8c/kicad_AmigaAdapter/VideoSlot/UKC_JMC_Paula/output/RGBtoHDMI_Paula_Rev8_Preview.png" alt="Black Rev 8 video-slot PCB with white silkscreen, gold edge contacts and a separate Paula audio header"></a>
     </td>
     <td valign="middle">
       <strong><a href="https://github.com/HoodPaul/amiga-2000-3000-rgb-to-hdmi">RGBtoHDMI with Paula audio</a></strong>
