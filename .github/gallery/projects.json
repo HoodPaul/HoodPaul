@@ -12,7 +12,7 @@
       {
         "name": "Amiga 4000D",
         "slug": "a4000d",
-        "note": "Black RetroZen desktop, BFG9060, Mediator and the first A7 SIMM test."
+        "note": "Black RetroZen desktop, BFG9060, Mediator and the first test of our custom 72-pin FPM SIMMs."
       },
       {
         "name": "Amiga 500",
@@ -39,11 +39,11 @@
   {
     "id": 1426087108,
     "section": "Memory",
-    "title": "72-pin FPM SIMM · Rev A7",
-    "description": "We built 4 MB and 8 MB SIMMs using Hyundai chips recovered from donor modules. In our first test, my A4000D recognised <strong>18 MB</strong> across five SIMMs.<br><br>One 8 MB SIMM supplied <strong>2 MB of Chip RAM</strong>. Four 4 MB SIMMs supplied <strong>16 MB of Fast RAM</strong>.",
+    "title": "Amiga 72-pin FPM SIMM (1M×16)",
+    "description": "We built 4 MB and 8 MB SIMMs on Rev A7 boards using Hyundai chips recovered from donor modules. In our first test, my A4000D recognised <strong>18 MB</strong> across five SIMMs.<br><br>One 8 MB SIMM supplied <strong>2 MB of Chip RAM</strong>. Four 4 MB SIMMs supplied <strong>16 MB of Fast RAM</strong>.",
     "image": "previews/kicad-front.png",
     "revision": "d3e99a2dc3838de87a76dd99e91f068394c53177",
-    "alt": "Black A7 SIMM with two DRAM footprints on the front, white silkscreen and gold edge contacts",
+    "alt": "Black 72-pin FPM SIMM (Rev A7) with two DRAM footprints on the front, white silkscreen and gold edge contacts",
     "links": {
       "First hardware test": "docs/2026-11-07-FIRST-A4000D-HARDWARE-TEST.md",
       "Installed modules": "docs/hardware-tests/2026-11-07/a4000d-reva7-installed-simms.png",
@@ -53,11 +53,11 @@
   {
     "id": 1451376039,
     "section": "Memory",
-    "title": "72-pin FPM SIMM · Rev X1",
-    "description": "A second layout for reusing 1M × 4 DRAMs from damaged SIMMs. Eight chips make a 4 MB module and sixteen make an 8 MB module. The X1 is an untested prototype.",
+    "title": "Amiga 72-pin FPM SIMM (1M×4)",
+    "description": "Rev X1 reuses working chips from damaged SIMMs. Eight chips make a 4 MB module and sixteen make an 8 MB module. This prototype has yet to be tested in hardware.",
     "image": "previews/kicad-front.png",
     "revision": "cc4ba4ea830ba563fc9f6d15a8e5571a91b2f289",
-    "alt": "Black X1 SIMM with eight DRAM footprints on the front, white silkscreen and gold edge contacts",
+    "alt": "Black 72-pin FPM SIMM (Rev X1) with eight DRAM footprints on the front, white silkscreen and gold edge contacts",
     "links": {
       "Assembly guide": "ASSEMBLY.md",
       "Design review": "validation/RELEASE-REVIEW.md"
