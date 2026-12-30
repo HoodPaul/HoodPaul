@@ -80,7 +80,7 @@
     "id": 1434682863,
     "section": "Expansion boards",
     "title": "Amiga 4000D IDE expansion",
-    "description": "This compact PCB combines two 40-pin IDE headers with a floppy pass-through. The design allows for up to four IDE devices with compatible software. Physical fit and operation still need testing.",
+    "description": "Our Rev 0.1 board fitted perfectly and worked on the A4000D. We needed IDEfix to see both 40-pin IDE channels. The board also has a 34-pin floppy pass-through.",
     "image": "previews/kicad-front.png",
     "revision": "5e8c377cc9b89ea9f52ef977c23135db7c787319",
     "alt": "Black A4000D IDE expansion PCB with white connector labels and gold through-hole pads",
