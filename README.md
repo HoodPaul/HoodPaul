@@ -61,7 +61,7 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
     </td>
     <td valign="middle">
       <strong><a href="https://github.com/HoodPaul/amiga-4000d-ide-expansion">Amiga 4000D IDE expansion</a></strong>
-      <p>This compact PCB combines two 40-pin IDE headers with a floppy pass-through. The design allows for up to four IDE devices with compatible software. Physical fit and operation still need testing.</p>
+      <p>Our Rev 0.1 board fitted perfectly and worked on the A4000D. We needed IDEfix to see both 40-pin IDE channels. The board also has a 34-pin floppy pass-through.</p>
       <a href="https://github.com/HoodPaul/amiga-4000d-ide-expansion/blob/main/docs/MECHANICAL.md">Mechanical details</a> · <a href="https://github.com/HoodPaul/amiga-4000d-ide-expansion/blob/main/docs/ASSEMBLY.md">Assembly guide</a>
     </td>
   </tr>
