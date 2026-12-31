@@ -114,18 +114,72 @@ function row(repo, card) {
   }).join('<br>');
   const links = Object.entries(card.links).map(([label, path]) =>
     '<a href="' + url + '/blob/' + encodePath(repo.default_branch) + '/' + encodePath(path) + '">' + escape(label) + '</a>');
+  return formatRow(url, card.title, pictures, card.description, links);
+}
+
+function formatRow(url, title, pictures, description, links) {
   return [
     '  <tr>',
     '    <td width="36%" align="center" valign="middle">',
     '      ' + pictures,
     '    </td>',
     '    <td valign="middle">',
-    '      <strong><a href="' + url + '">' + escape(card.title) + '</a></strong>',
-    '      <p>' + card.description + '</p>',
+    '      <strong><a href="' + url + '">' + escape(title) + '</a></strong>',
+    '      <p>' + description + '</p>',
     '      ' + (links.join(' · ') || '<a href="' + url + '">View project</a>'),
     '    </td>',
     '  </tr>'
   ].join('\n');
+}
+
+// The website has already grouped STL variants and nested source folders.
+// Read its JSON as data only, without checking out or executing other repositories.
+async function printRows(repo, site, get) {
+  const file = await get('/repos/' + owner + '/' + site.name + '/contents/_data/github_designs.json');
+  if (file?.encoding !== 'base64' || !file.content) throw new Error('Missing print catalogue');
+  const index = JSON.parse(Buffer.from(file.content, 'base64').toString('utf8'));
+  const root = 'https://github.com/' + owner + '/' + repo.name;
+  const raw = 'https://raw.githubusercontent.com/' + owner + '/';
+  const branch = encodePath(repo.default_branch);
+  const siteFiles = raw + site.name + '/' + encodePath(site.default_branch);
+  const website = 'https://' + owner.toLowerCase() + '.github.io/' + site.name;
+  const {prints} = index;
+  // The site omits the collection when the last model has been removed.
+  if (!prints && Array.isArray(index.visible) && index.featured) return [];
+  if (prints?.url !== root || !Array.isArray(prints.projects)) throw new Error('Invalid print catalogue');
+  const seen = new Set();
+  const local = path => /^\/(?:assets\/designs|photos)\/[a-z0-9_./-]+\.(?:png|jpe?g|webp|gif)$/i.test(path)
+    && !path.split('/').some(part => part === '..' || part === '.');
+  return prints.projects.map(project => {
+    const {folder, name, description, status, picture, localPicture} = project;
+    if (![folder, name, description, status].every(v => typeof v === 'string' && v.trim()) ||
+        folder.split('/').some(part => !part || part.startsWith('.')) || seen.has(folder)) {
+      throw new Error('Invalid or duplicate print folder');
+    }
+    seen.add(folder);
+    const path = branch + '/' + encodePath(folder);
+    const url = escape(root + '/tree/' + path);
+    const formats = escape(plain(status));
+    let src;
+    if (picture) {
+      const prefix = raw + repo.name + '/' + path + '/';
+      if (!picture.startsWith(prefix) || !new URL(picture).href.startsWith(new URL(prefix).href) ||
+          !/\.(png|jpe?g|webp|gif)$/i.test(picture)) throw new Error('Invalid print preview');
+      src = picture;
+    } else if (localPicture) {
+      if (!local(localPicture)) throw new Error('Invalid local preview');
+      src = siteFiles + localPicture;
+    }
+    const image = src
+      ? '<a href="' + url + '"><img width="100%" src="' + escape(src) + '" alt="' + escape(plain(project.alt || name)) + '"></a>'
+      : '<strong>' + formats + '</strong>';
+    const links = ['<a href="' + url + '">Print files and notes</a>'];
+    for (const link of project.links || []) {
+      if (local(link.href)) links.push('<a href="' + escape(website + link.href) + '">' + escape(plain(link.label)) + '</a>');
+    }
+    if (src) links.push(formats);
+    return formatRow(url, plain(name), image, escape(plain(description)), links);
+  });
 }
 
 async function refresh(source, get = api) {
@@ -139,11 +193,23 @@ async function refresh(source, get = api) {
     sections.get(section).push(html);
   }
   const collections = new Map();
+  const headings = new Map();
   for (const card of curated) {
     const repo = repos.find(r => r.id === card.id);
     if (!repo) continue;
     if (card.machines) collections.set(card.section, builds(repo, card));
-    else add(card.section, row(repo, card));
+    else if (card.printsFrom) {
+      const site = repos.find(r => r.id === card.printsFrom);
+      const url = 'https://github.com/' + owner + '/' + repo.name;
+      const links = ['[Amiga 3D Prints](' + url + ')'];
+      if (!sections.has(card.section)) sections.set(card.section, []);
+      if (site) {
+        const rows = await printRows(repo, site, get);
+        for (const html of rows) add(card.section, html);
+        links.push('[Website gallery](https://' + owner.toLowerCase() + '.github.io/' + site.name + '/designs.html#printed-parts)');
+      }
+      headings.set(card.section, links.join(' · '));
+    } else add(card.section, row(repo, card));
   }
   const additional = repos.filter(r => !curated.some(c => c.id === r.id));
   additional.sort((a, b) => a.name.localeCompare(b.name, 'en'));
@@ -154,7 +220,9 @@ async function refresh(source, get = api) {
     nav.push('[Building your own](#building-your-own)');
   }
   nav.push('[Browse tagged projects](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)');
-  const blocks = [...sections].map(([title, rows]) => '## ' + title + '\n\n<table>\n' + rows.join('\n') + '\n</table>');
+  const blocks = [...sections].map(([title, rows]) => [
+    '## ' + title, headings.get(title), rows.length ? '<table>\n' + rows.join('\n') + '\n</table>' : ''
+  ].filter(Boolean).join('\n\n'));
   const diaries = [...collections].map(([title, text]) => '## ' + title + '\n\n' + text);
   const content = [nav.join(' · '), ...diaries, ...blocks].join('\n\n');
   return source.slice(0, source.indexOf(start) + start.length) + '\n\n' + content + '\n\n' + source.slice(source.indexOf(end));

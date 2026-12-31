@@ -89,15 +89,117 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
 
 ## Printed parts and repairs
 
+[Amiga 3D Prints](https://github.com/HoodPaul/amiga-3d-prints) · [Website gallery](https://hoodpaul.github.io/amiga-builds/designs.html#printed-parts)
+
 <table>
   <tr>
     <td width="36%" align="center" valign="middle">
-      <a href="https://github.com/HoodPaul/amiga-3d-prints"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/f9c74ea880b5bca38b54a1527572ca4650dceb3e/drive-caddy-2000-eatx/Preview.png" alt="Front and rear views of the two-piece A2000 EATX drive caddy"></a>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/drive-caddy-2000-eatx/Preview.png" alt="A2000 EATX drive caddy preview"></a>
     </td>
     <td valign="middle">
-      <strong><a href="https://github.com/HoodPaul/amiga-3d-prints">3D-printed Amiga parts</a></strong>
-      <p>Fitting a slim optical drive and two floppy drives into a Fractal Design Focus G led to the caddy shown here. The collection also includes a BlueSCSI tray, port brackets and power board mounts.</p>
-      <a href="https://github.com/HoodPaul/amiga-3d-prints/blob/main/drive-caddy-2000-eatx/README.md">A2000 EATX caddy</a> · <a href="https://github.com/HoodPaul/amiga-3d-prints/blob/main/bluescsi-a4000-tray/README.md">A4000 BlueSCSI tray</a>
+      <strong><a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx">A2000 EATX drive caddy</a></strong>
+      <p>I made this two-piece caddy to fit a slim DVD drive, a floppy drive and a Gotek into the Fractal Design Focus G case.</p>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx">Print files and notes</a> · <a href="https://hoodpaul.github.io/amiga-builds/photos/diary/a2000-eatx-drive-carrier-draft.png">Trial print</a> · STL · STEP
+    </td>
+  </tr>
+  <tr>
+    <td width="36%" align="center" valign="middle">
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a2000-eatx-power-distribution-mount"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/amiga-a2000-eatx-power-distribution-mount/Preview.jpg" alt="A2000 EATX power board mount preview"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a2000-eatx-power-distribution-mount">A2000 EATX power board mount</a></strong>
+      <p>Reinforced bar spanning fan mounting holes on 126 mm centres, with flat fixing tabs.</p>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a2000-eatx-power-distribution-mount">Print files and notes</a> · STL · 3MF · OpenSCAD
+    </td>
+  </tr>
+  <tr>
+    <td width="36%" align="center" valign="middle">
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-cpu-fan-bracket"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/amiga-a4000-cpu-fan-bracket/Preview.png" alt="68060 CPU fan bracket preview"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-cpu-fan-bracket">68060 CPU fan bracket</a></strong>
+      <p>I fitted this bracket to the BFG9060 in my A4000D. It holds a 60 × 60 × 15 mm fan over the 68060’s 50 × 50 × 15 mm heatsink.</p>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-cpu-fan-bracket">Print files and notes</a> · 3MF
+    </td>
+  </tr>
+  <tr>
+    <td width="36%" align="center" valign="middle">
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/bluescsi-a4000-tray"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/bluescsi-a4000-tray/Preview.png" alt="BlueSCSI tray preview"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/bluescsi-a4000-tray">BlueSCSI tray</a></strong>
+      <p>I fitted this low-profile tray in the RetroZen A4000D case to hold the 50-pin BlueSCSI board.</p>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/bluescsi-a4000-tray">Print files and notes</a> · STL · OpenSCAD
+    </td>
+  </tr>
+  <tr>
+    <td width="36%" align="center" valign="middle">
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/sd35vc0-expansion-bay-bracket/SD-IDE-A4000-Preview.png" alt="SD35VC0 expansion bay bracket preview"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket">SD35VC0 expansion bay bracket</a></strong>
+      <p>SD-to-IDE tray with a square front face, honeycomb base and recessed M3 nuts.</p>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/sd35vc0-expansion-bay-bracket">Print files and notes</a> · STL · 3MF
+    </td>
+  </tr>
+  <tr>
+    <td width="36%" align="center" valign="middle">
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-power-distribution-mount"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/amiga-a4000-power-distribution-mount/Preview.jpg" alt="A4000 power board mount preview"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-power-distribution-mount">A4000 power board mount</a></strong>
+      <p>Side bracket for an optical drive, with a raised PCB position and rear M3 nut pockets.</p>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-power-distribution-mount">Print files and notes</a> · STL · 3MF · OpenSCAD
+    </td>
+  </tr>
+  <tr>
+    <td width="36%" align="center" valign="middle">
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/single-usb-mount"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/single-usb-mount/Preview.png" alt="Single USB-A mount preview"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/single-usb-mount">Single USB-A mount</a></strong>
+      <p>Two-piece clamp for the RetroZen replica case and AMST-AF-BK cable, using four M3 × 8 mm fixings.</p>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/single-usb-mount">Print files and notes</a> · STL · OpenSCAD
+    </td>
+  </tr>
+  <tr>
+    <td width="36%" align="center" valign="middle">
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/ratte-auto-monitor-switch-bracket"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/ratte-auto-monitor-switch-bracket/Preview.png" alt="Ratte Auto Monitor Switch bracket preview"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/ratte-auto-monitor-switch-bracket">Ratte Auto Monitor Switch bracket</a></strong>
+      <p>Dual VGA openings and top-loading M3 nut slots for the RetroZen replica case.</p>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/ratte-auto-monitor-switch-bracket">Print files and notes</a> · STL · OpenSCAD
+    </td>
+  </tr>
+  <tr>
+    <td width="36%" align="center" valign="middle">
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-keyboard-mouse-plate"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/amiga-a4000-keyboard-mouse-plate/Preview.png" alt="Mouse and joystick port plate preview"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-keyboard-mouse-plate">Mouse and joystick port plate</a></strong>
+      <p>85 mm cover with a 5 mm overlap on each side of a 75 mm case opening.</p>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/amiga-a4000-keyboard-mouse-plate">Print files and notes</a> · STL · STEP · OpenSCAD
+    </td>
+  </tr>
+  <tr>
+    <td width="36%" align="center" valign="middle">
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp-lan-mount"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/zorro-lan-ide-cp-lan-mount/Preview.png" alt="Zorro LAN IDE CP socket mount preview"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp-lan-mount">Zorro LAN IDE CP socket mount</a></strong>
+      <p>Adjustable PCB bracket with a close-fitting bezel, captive M3 nuts and reinforced feet.</p>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp-lan-mount">Print files and notes</a> · STL · OpenSCAD
+    </td>
+  </tr>
+  <tr>
+    <td width="36%" align="center" valign="middle">
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-builds/main/assets/designs/ethernet-bezel-spacers.png" alt="The pair of 14 mm Ethernet bezel spacers, rendered from the v0.2 STL"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers">Zorro LAN IDE CP bezel spacers</a></strong>
+      <p>Paired 12–16 mm blocks with captive M3 nuts and adjustable bezel fixings.</p>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers">Print files and notes</a> · STL · OpenSCAD
     </td>
   </tr>
   <tr>

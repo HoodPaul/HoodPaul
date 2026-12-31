@@ -125,15 +125,7 @@
   {
     "id": 1453874556,
     "section": "Printed parts and repairs",
-    "title": "3D-printed Amiga parts",
-    "description": "Fitting a slim optical drive and two floppy drives into a Fractal Design Focus G led to the caddy shown here. The collection also includes a BlueSCSI tray, port brackets and power board mounts.",
-    "image": "drive-caddy-2000-eatx/Preview.png",
-    "revision": "f9c74ea880b5bca38b54a1527572ca4650dceb3e",
-    "alt": "Front and rear views of the two-piece A2000 EATX drive caddy",
-    "links": {
-      "A2000 EATX caddy": "drive-caddy-2000-eatx/README.md",
-      "A4000 BlueSCSI tray": "bluescsi-a4000-tray/README.md"
-    }
+    "printsFrom": 1516446996
   },
   {
     "id": 1507482103,

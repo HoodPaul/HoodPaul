@@ -22,9 +22,17 @@ Edit the introduction and closing notes in the [profile README](../../README.md)
 
 The collection uses a single public repository entry with a `machines` list. Entries with a `note` appear in the build diary table. The other machines appear below it as links. The website and Markdown files are in [amiga-builds](https://github.com/HoodPaul/amiga-builds). Photo and component updates belong there.
 
+## Individual 3D prints
+
+Add each design to its own folder in [amiga-3d-prints](https://github.com/HoodPaul/amiga-3d-prints). Include the model files, a short `README.md` and a `Preview.png` or `Preview.jpg` when available. Give nested projects their own README. Sizes, revisions and source files within one project stay together. See [how the website groups print files](https://github.com/HoodPaul/amiga-builds/blob/main/CONTRIBUTING.md#individual-3d-prints).
+
+The `printsFrom` setting identifies the public build website by its GitHub repository ID. The profile reads the website’s [generated print catalogue](https://github.com/HoodPaul/amiga-builds/blob/main/_data/github_designs.json) and links directly to each project folder. Change captions and fitting notes at the source. The profile uses the same order, descriptions and images as the website. The DB23 connector stays separate.
+
+The website checks for changes every six hours, 30 minutes before the profile check. For an immediate update, run [Refresh hardware designs](https://github.com/HoodPaul/amiga-builds/actions/workflows/hardware-designs.yml) first. Once it finishes, run [Refresh Amiga gallery](https://github.com/HoodPaul/HoodPaul/actions/workflows/amiga-gallery.yml).
+
 ## Running a check
 
-The [workflow](../workflows/amiga-gallery.yml) checks at 00:23, 06:23, 12:23 and 18:23 UTC, and after relevant pushes to `main`. For an immediate refresh, open **Actions**, select **Refresh Amiga gallery** and choose **Run workflow** on `main`. No personal access token is required.
+The [workflow](../workflows/amiga-gallery.yml) checks at 01:07, 07:07, 13:07 and 19:07 UTC, and after relevant pushes to `main`. For an immediate refresh, open **Actions**, select **Refresh Amiga gallery** and choose **Run workflow** on `main`. No personal access token is required.
 
 GitHub can [pause scheduled runs after 60 days without repository activity](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule). If the workflow is disabled, select **Enable workflow** before running it.
 

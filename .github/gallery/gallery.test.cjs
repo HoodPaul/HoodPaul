@@ -113,3 +113,61 @@ test('show the six Amigas and the Pi 500+ above the hardware gallery only when p
   const hidden = list(hardware, { ...repo, private: true, visibility: 'private' });
   assert.equal(await refresh(html, hidden), await refresh(doc, list(hardware)));
 });
+
+const printCard = curated.find(c => c.printsFrom);
+const prints = make(printCard.id, 'amiga-3d-prints');
+const site = make(printCard.printsFrom, 'amiga-builds');
+const sample = {
+  folder: 'ports/USB #1', name: 'USB <A> & cover', description: 'Clip for a 28 mm opening.',
+  status: 'STL · OpenSCAD', picture: 'https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/ports/USB%20%231/Preview.png'
+};
+const indexOfPrints = projects => ({prints: {url:'https://github.com/HoodPaul/amiga-3d-prints', projects}});
+const withIndex = (index, extra = []) => async path => {
+  if (path.startsWith('/users/')) return [profile, prints, site, ...extra];
+  assert.equal(path, '/repos/HoodPaul/amiga-builds/contents/_data/github_designs.json');
+  return {encoding:'base64',content:Buffer.from(JSON.stringify(index)).toString('base64')};
+};
+
+test('each print has its own folder, picture, escaped caption and formats alongside the separate DB23', async () => {
+  const db = make(1507482103, 'amiga-db23-alternative');
+  const spacer = {folder:'spacers',name:'Spacers',description:'Two sizes.',status:'STL',
+    localPicture:'/assets/designs/spacers.png',links:[{label:'Trial print',href:'/photos/diary/trial.png'}]};
+  const source = withIndex(indexOfPrints([sample,spacer]),[db]);
+  const html = await refresh(doc, source);
+  assert.equal(html.match(/<tr>/g).length, 3);
+  assert.equal(html.match(/## Printed parts and repairs/g).length, 1);
+  assert.ok(html.includes('href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/ports/USB%20%231"'));
+  assert.ok(html.includes('src="' + sample.picture + '"'));
+  assert.ok(html.includes('USB &lt;A&gt; &amp; cover'));
+  assert.ok(html.includes('STL · OpenSCAD'));
+  assert.ok(html.includes('src="https://raw.githubusercontent.com/HoodPaul/amiga-builds/main/assets/designs/spacers.png"'));
+  assert.ok(html.includes('href="https://hoodpaul.github.io/amiga-builds/photos/diary/trial.png"'));
+  assert.ok(html.includes('Right-angle DB23 connector'));
+  assert.doesNotMatch(html,/More Amiga projects|3D-printed Amiga parts/);
+  assert.equal(await refresh(html, source),html);
+});
+
+test('new print without an image, later removal and visibility changes leave no stale print rows', async () => {
+  const item = {...sample, picture:undefined};
+  const first = await refresh(doc, withIndex(indexOfPrints([item])));
+  assert.match(first,/Print files and notes/);
+  assert.doesNotMatch(first,/<img|undefined/);
+  const empty = await refresh(first,withIndex({visible:[],featured:{}}));
+  assert.doesNotMatch(empty,/Print files and notes|<tr>/);
+  assert.equal(await refresh(empty,withIndex(indexOfPrints([item]))),first);
+  const hidden = await refresh(first,list(site,{...prints,private:true,visibility:'private'}));
+  assert.doesNotMatch(hidden,/amiga-3d-prints|Printed parts and repairs/);
+  const noSite = await refresh(first,list(prints,{...site,private:true,visibility:'private'}));
+  assert.match(noSite,/Amiga 3D Prints/);
+  assert.doesNotMatch(noSite,/amiga-builds|\/tree\/main\/ports/);
+});
+
+test('incomplete catalogues, duplicate folders and unexpected preview sources cannot replace the gallery', async () => {
+  await assert.rejects(refresh(doc,list(site,prints)),/Missing print catalogue/);
+  await assert.rejects(refresh(doc,withIndex({})),/Invalid print catalogue/);
+  for (const projects of [[sample,sample],[{...sample,folder:'../secret'}],
+    [{...sample,picture:'https://example.org/unrelated.png'}],
+    [{...sample,picture:undefined,localPicture:'/assets/designs/../other.png'}]]) {
+    await assert.rejects(refresh(doc,withIndex(indexOfPrints(projects))),/Invalid/);
+  }
+});
