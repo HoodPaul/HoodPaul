@@ -57,6 +57,16 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
   </tr>
   <tr>
     <td width="36%" align="center" valign="middle">
+      <a href="https://github.com/HoodPaul/amiga-ppc-carrier"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-ppc-carrier/9b9804771e92d74042eca8a6a73c97bfe7717a22/Amiga-PPC-v1.0/Reference/Front.png" alt="Amiga PPC Carrier Rev 1.0 front layout with the detachable fan plate on the right"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/HoodPaul/amiga-ppc-carrier">Amiga PPC Carrier</a></strong>
+      <p>Active development. Our untested Rev 1.0 prototype pairs a Motorola / Emerson PrPMC8005E-1259 PowerPC module with a 32-bit PCI slot on the A4000D Mediator. The module and bracket still need a physical fit check.</p>
+      <a href="https://github.com/HoodPaul/amiga-ppc-carrier/blob/main/REVIEW.md">Review checklist</a> · <a href="https://github.com/HoodPaul/amiga-ppc-carrier/blob/main/DISCLAIMER.md">Development notice</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="36%" align="center" valign="middle">
       <a href="https://github.com/HoodPaul/amiga-4000d-ide-expansion"><img width="72%" src="https://raw.githubusercontent.com/HoodPaul/amiga-4000d-ide-expansion/5e8c377cc9b89ea9f52ef977c23135db7c787319/previews/kicad-front.png" alt="Black A4000D IDE expansion PCB with white connector labels and gold through-hole pads"></a>
     </td>
     <td valign="middle">
