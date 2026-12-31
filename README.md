@@ -98,8 +98,8 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
     </td>
     <td valign="middle">
       <strong><a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/a1200-tower-usb-hub-mount">A1200 Tower USB hub mount</a></strong>
-      <p>This bracket holds a USB hub below the power supply in a Fractal Design Focus G. It reuses the two holes for a dummy load on arymanx’s rear panel.</p>
-      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/a1200-tower-usb-hub-mount">Print files and notes</a> · 3MF
+      <p>This bracket holds the sky-blue four-port GL850G USB 2.0 hub fitted to the back of the RISKYKVM keyboard and mouse adaptor.</p>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/a1200-tower-usb-hub-mount">Print files and notes</a> · STL · 3MF
     </td>
   </tr>
   <tr>
