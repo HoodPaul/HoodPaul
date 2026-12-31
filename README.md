@@ -94,6 +94,16 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
 <table>
   <tr>
     <td width="36%" align="center" valign="middle">
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/a1200-tower-usb-hub-mount"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/a1200-tower-usb-hub-mount/Preview.png" alt="A1200 Tower USB hub mount preview"></a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/a1200-tower-usb-hub-mount">A1200 Tower USB hub mount</a></strong>
+      <p>This bracket holds a USB hub below the power supply in a Fractal Design Focus G. It reuses the two holes for a dummy load on arymanx’s rear panel.</p>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/a1200-tower-usb-hub-mount">Print files and notes</a> · 3MF
+    </td>
+  </tr>
+  <tr>
+    <td width="36%" align="center" valign="middle">
       <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/drive-caddy-2000-eatx"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/drive-caddy-2000-eatx/Preview.png" alt="A2000 EATX drive caddy preview"></a>
     </td>
     <td valign="middle">
@@ -194,7 +204,7 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
   </tr>
   <tr>
     <td width="36%" align="center" valign="middle">
-      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-builds/main/assets/designs/ethernet-bezel-spacers.png" alt="The pair of 14 mm Ethernet bezel spacers, rendered from the v0.2 STL"></a>
+      <a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-3d-prints/main/zorro-lan-ide-cp/ethernet-bezel-spacers/Preview.png" alt="Zorro LAN IDE CP bezel spacers preview"></a>
     </td>
     <td valign="middle">
       <strong><a href="https://github.com/HoodPaul/amiga-3d-prints/tree/main/zorro-lan-ide-cp/ethernet-bezel-spacers">Zorro LAN IDE CP bezel spacers</a></strong>
