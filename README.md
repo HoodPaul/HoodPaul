@@ -57,7 +57,7 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
   </tr>
   <tr>
     <td width="36%" align="center" valign="middle">
-      <a href="https://github.com/HoodPaul/amiga-ppc-carrier"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-ppc-carrier/932c4c45e43d03829af5f4dc96ec9ff29648b9b4/Amiga-PPC-v1.0/Reference/Front.png" alt="Amiga PPC Carrier Rev 1.0 front with LK1 above the PCI fingers and the snap-off fan plate on the right"></a><br><a href="https://github.com/HoodPaul/amiga-ppc-carrier"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-ppc-carrier/932c4c45e43d03829af5f4dc96ec9ff29648b9b4/Amiga-PPC-v1.0/Reference/Rear.png" alt="Amiga PPC Carrier Rev 1.0 rear with TP5 and TP6 above the UK Computing and JMC logos"></a>
+      <a href="https://github.com/HoodPaul/amiga-ppc-carrier"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-ppc-carrier/f4f64a9ca70ae5731dc1b0f4ad5ff9aaa99c1565/Amiga-PPC-v1.0/Reference/Front.png" alt="Amiga PPC Carrier Rev 1.0 front with LK1 above the PCI fingers and the snap-off fan plate on the right"></a><br><a href="https://github.com/HoodPaul/amiga-ppc-carrier"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-ppc-carrier/f4f64a9ca70ae5731dc1b0f4ad5ff9aaa99c1565/Amiga-PPC-v1.0/Reference/Rear.png" alt="Amiga PPC Carrier Rev 1.0 rear with TP5 and TP6 above the UK Computing and JMC logos"></a>
     </td>
     <td valign="middle">
       <strong><a href="https://github.com/HoodPaul/amiga-ppc-carrier">Amiga PPC Carrier</a></strong>
