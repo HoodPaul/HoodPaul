@@ -57,7 +57,7 @@ I’m Paul from [UK Computing Limited](https://ukcomputing.co.uk/). I work with 
   </tr>
   <tr>
     <td width="36%" align="center" valign="middle">
-      <a href="https://github.com/HoodPaul/amiga-ppc-carrier"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-ppc-carrier/0a937a3585356b67608978d4d6a2acec0f1f3c5a/Amiga-PPC-v1.0/Reference/Front.png" alt="Amiga PPC Carrier Rev 1.0 front with the power warning above the fan opening, the vertical PrPMC label on the left and the detachable fan plate on the right"></a><br><a href="https://github.com/HoodPaul/amiga-ppc-carrier"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-ppc-carrier/0a937a3585356b67608978d4d6a2acec0f1f3c5a/Amiga-PPC-v1.0/Reference/Rear.png" alt="Amiga PPC Carrier Rev 1.0 rear with TP5 and TP6 above the UK Computing and JMC logos"></a>
+      <a href="https://github.com/HoodPaul/amiga-ppc-carrier"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-ppc-carrier/76e579b7d34f73c95ba7417bec36e2b28ce0b573/Amiga-PPC-v1.0/Reference/Front.png" alt="Amiga PPC Carrier Rev 1.0 front with vertical capacitors C1 and C2 beside U1, the power warning above the fan opening and the detachable plate on the right"></a><br><a href="https://github.com/HoodPaul/amiga-ppc-carrier"><img width="100%" src="https://raw.githubusercontent.com/HoodPaul/amiga-ppc-carrier/76e579b7d34f73c95ba7417bec36e2b28ce0b573/Amiga-PPC-v1.0/Reference/Rear.png" alt="Amiga PPC Carrier Rev 1.0 rear with TP5 and TP6 above the UK Computing and JMC logos"></a>
     </td>
     <td valign="middle">
       <strong><a href="https://github.com/HoodPaul/amiga-ppc-carrier">Amiga PPC Carrier</a></strong>

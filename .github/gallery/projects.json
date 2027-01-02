@@ -82,8 +82,8 @@
     "title": "Amiga PPC Carrier",
     "description": "Active development. Our untested Rev 1.0 prototype pairs a Motorola / Emerson PrPMC8005E-1259 PowerPC module with a 32-bit PCI slot on the A4000D Mediator. The module and bracket still need a physical fit check.",
     "image": "Amiga-PPC-v1.0/Reference/Front.png",
-    "revision": "0a937a3585356b67608978d4d6a2acec0f1f3c5a",
-    "alt": "Amiga PPC Carrier Rev 1.0 front with the power warning above the fan opening, the vertical PrPMC label on the left and the detachable fan plate on the right",
+    "revision": "76e579b7d34f73c95ba7417bec36e2b28ce0b573",
+    "alt": "Amiga PPC Carrier Rev 1.0 front with vertical capacitors C1 and C2 beside U1, the power warning above the fan opening and the detachable plate on the right",
     "links": {
       "Review checklist": "REVIEW.md",
       "Development notice": "DISCLAIMER.md"
